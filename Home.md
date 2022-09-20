@@ -7,16 +7,16 @@ This project will be a convenient pick up & delivery app, which is designed to h
 
 The roles vary for each type of product and, for small project teams, folks will serve multiple roles.  Provide first names of the individuals that will take on each role.  This is a list of common roles:
 
-- Project Lead: 
+- Project Lead: Zening
 - Project Manager: Zening
-- Development Lead: yiyang
+- Development Lead: Zening
 - Architect: yixiang
-- Developers: all team memebers
+- Developers: all team members
 - DevOps lead: yulong
 - Test Lead: yinda
 - UX Designer: zening
 - Risk Management: zening
-- Requirements Engineer: yixiang
+- Requirements Engineer: yiyang
 
 ## Communications Plan
 
