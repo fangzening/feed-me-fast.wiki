@@ -10,7 +10,7 @@ The roles vary for each type of product and, for small project teams, folks will
 - Project Manager:
 - Development Lead:
 - Architect:
-- Developers:
+- Developers: Yinda Yang
 - DevOps lead:
 - Test Lead:
 - UX Designer:
