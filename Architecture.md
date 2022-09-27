@@ -16,6 +16,13 @@ Coding: IntelliJ, VScode, github.
 ## Solution Design
 High-level Context view
 ## sample view:
+### Context diagram
+![context diagram](https://user-images.githubusercontent.com/43937850/192622680-60634d9c-6a8e-47d0-a075-250afb83dc7e.png)
+
+### container diagram
+![Container diagram](https://user-images.githubusercontent.com/43937850/192622772-a90d7ee9-22a5-4abd-b32d-9f9ac4050898.jpeg)
+
+
 
 
 
