@@ -30,4 +30,10 @@ High-level Context view
 
 
 ## Non-functional requirements
-## Assumptions
+-Accessibility: planned publishment on IOS app store and google play, however, if the android environment is too complicated, probably only on IOS, based on the limited time period.
+-Capacity: initial estimation about 20 orders at the same time.
+-Availability: The app will cover about 20 to 30 blocks of city areas. 
+-Testability: Will include unit test and manual test at the end of the development phase.
+-Security: Will have encryption to protect user's account.
+## Assumptions:
+We are still struggling about using which kind of framework, Django/Spring boot, due to their unique characters and advantages. 
