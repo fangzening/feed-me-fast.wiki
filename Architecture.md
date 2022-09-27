@@ -22,8 +22,11 @@ High-level Context view
 ### container diagram
 ![Container diagram](https://user-images.githubusercontent.com/43937850/192622772-a90d7ee9-22a5-4abd-b32d-9f9ac4050898.jpeg)
 
+### component diagram
+![Component diagram](https://user-images.githubusercontent.com/43937850/192622986-0a62bf2a-ba34-424b-9530-4bf8e69d7b36.jpeg)
 
-
+### class diagram
+![Class diagram code](https://user-images.githubusercontent.com/43937850/192623032-37b9f774-8feb-47b9-a568-a4f00491ac3b.jpeg)
 
 
 ## Non-functional requirements
