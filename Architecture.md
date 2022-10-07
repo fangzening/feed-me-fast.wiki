@@ -19,7 +19,7 @@ Coding: IntelliJ, VScode, github.
 ![context diagram](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/c4-1.jpg.jpg)
 
 ### container diagram
-![Container diagram](https://user-images.githubusercontent.com/43937850/192622772-a90d7ee9-22a5-4abd-b32d-9f9ac4050898.jpeg)
+![Container diagram](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/C4-2.jpg.jpg)
 
 ### component diagram
 ![Component diagram](https://user-images.githubusercontent.com/43937850/192622986-0a62bf2a-ba34-424b-9530-4bf8e69d7b36.jpeg)
