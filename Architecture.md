@@ -16,7 +16,7 @@ Coding: IntelliJ, VScode, github.
 ## Solution Design
 
 ### Context diagram
-![context diagram](https://user-images.githubusercontent.com/43937850/192622680-60634d9c-6a8e-47d0-a075-250afb83dc7e.png)
+![context diagram](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/c4-1.jpg.jpg)
 
 ### container diagram
 ![Container diagram](https://user-images.githubusercontent.com/43937850/192622772-a90d7ee9-22a5-4abd-b32d-9f9ac4050898.jpeg)
