@@ -19,13 +19,13 @@ Coding: IntelliJ, VScode, github.
 ![context diagram](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/c4-1.jpg.jpg)
 
 ### container diagram
-![Container diagram](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/C4-2.jpg.jpg)
+<img width="857" alt="new container view" src="https://user-images.githubusercontent.com/43937850/195199645-a334b7a3-9920-4f84-81fa-1fda16f5dbd6.png">
+
 
 ### component diagram
 ![Component diagram](https://user-images.githubusercontent.com/43937850/192622986-0a62bf2a-ba34-424b-9530-4bf8e69d7b36.jpeg)
 
-### class diagram
-![Class diagram code](https://user-images.githubusercontent.com/43937850/192623032-37b9f774-8feb-47b9-a568-a4f00491ac3b.jpeg)
+
 
 
 ## Non-functional requirements
