@@ -35,9 +35,9 @@ The team will design the basic user interface and pages, build related database,
 
 ## Individual Team Member Status:
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+* **Zening Fang**: Working on architecture design, draw C4 graph for containers, design the user interface prototype.
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** coding for front end with react.js.
 
 * **Bob**: Bug solving and writing unit test.
 
