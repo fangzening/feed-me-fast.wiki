@@ -39,9 +39,9 @@ The team will design the basic user interface and pages, build related database,
     
   **Next week:** coding for front end with react.js.
 
-* **Bob**: Bug solving and writing unit test.
+* **Yixiang Zhang**: Learn the springboot framework and build a basic environment.
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:** Continue writing backend code.
 
 * **Carlos**: Worked on the Enhancing the product detail gathering.
 
