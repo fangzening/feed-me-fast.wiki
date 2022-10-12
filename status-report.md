@@ -1,4 +1,4 @@
-# Project {NAME-OF-PROJECT} Status Update
+# Project Feed me fast Status Update
 ## {MID} or {END} of Sprint X
 ## Date:  2022-MM-DD - 2022-MM-DD
 ## Major Project Feature Summary:
