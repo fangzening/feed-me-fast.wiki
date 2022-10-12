@@ -39,7 +39,7 @@ The team will design the basic user interface and pages, build related database,
 
 * **Zening Fang**: Working on architecture design, draw C4 graph for containers, design the user interface prototype.
     
-  **Next week:** coding for front end with react.js.
+  **Next week:** design and build SQL DB, set up spring boot start page and log in function..
 
 * **Yixiang Zhang**: Learn the springboot framework and build a basic environment.
 
