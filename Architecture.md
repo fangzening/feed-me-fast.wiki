@@ -22,9 +22,6 @@ Coding: IntelliJ, VScode, github.
 <img width="857" alt="new container view" src="https://user-images.githubusercontent.com/43937850/195199645-a334b7a3-9920-4f84-81fa-1fda16f5dbd6.png">
 
 
-### component diagram
-![Component diagram](https://user-images.githubusercontent.com/43937850/192622986-0a62bf2a-ba34-424b-9530-4bf8e69d7b36.jpeg)
-
 
 
 
