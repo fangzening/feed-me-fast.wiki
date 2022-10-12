@@ -54,10 +54,9 @@ The team will design the basic user interface and pages, build related database,
   **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
                  application.
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
+* **Yinda Yang**: Complete c4 graph, design user interface, communicate for design.
 
-  **Next week:** Trail of usability testing of the system. Updating final report.
+  **Next week:**  Work together for front end.
 
 ## Past week team activities:
 
