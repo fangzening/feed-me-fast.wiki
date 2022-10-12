@@ -45,7 +45,7 @@ The team will design the basic user interface and pages, build related database,
 
   **Next week:** Continue writing backend code.
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Yulong Yan**: Worked on the Enhancing the product detail gathering.
 
   **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
 
