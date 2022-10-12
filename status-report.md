@@ -1,6 +1,6 @@
 # Project Feed me fast Status Update
-## {MID} or {END} of Sprint X
-## Date:  2022-MM-DD - 2022-MM-DD
+## start of Sprint 1
+## Date:  2022-10-01 - 2022-10-11
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,27 +14,23 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
-| Implementation of CI/CD pipeline Backend | ✅ | 100% |
-| Sign Up / Sign In | ✅ | 100% |
-| Edit/delete a item or set as used | ✅ | 100% |
-| notify the user when an item is about to expire | ✅ | 100% |
-| Scan barcode  | ✅ | 100% |
-| Add expired item to a list | ✅ | 100% |
-| Estimate the expiration date based on the product category type | ✅ | 100% |
-| ... | ✅ | 100% |
+| come up with the complete user story | ✅ | 100%  |
+| reconstruct the C4 diagram for architecture | ✅ | 100% |
+| Sign Up / Sign In |  🔶 | 20% |
+| design the user interface prototype |  🔶 | 50% |
+
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
+We are at the start of the project, the team settled with the overall architecture, and are discussing the functions of prototype and try to design some interface page for front end. 
 
-The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
 
 ## Team Status Summary:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team will design the basic user interface and pages, build related database, at the same time, learn react.js and back-end architecture. 
 
 ## Team Goals for the upcoming week: 
-- Integration of expense report feature on the front end.
-- Writing unit tests.
+- settle down with work distribution.
+- write front end to have the basic 4 web pages
 
 
 ## Individual Team Member Status:
@@ -65,8 +61,8 @@ The team will continue with the development of the expense report feature, writi
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Working group meeting (ALL) 10/04/2022
+* page design (Bob & Carlos) 10/05/2022
 
 ## Team Project Decisions:
 * No changes since last week
