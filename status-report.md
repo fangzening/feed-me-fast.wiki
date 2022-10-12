@@ -58,6 +58,10 @@ The team will design the basic user interface and pages, build related database,
 
   **Next week:**  Work together for front end.
 
+* **YiYang Shi**: Making the springboot and complete new functions, finish the rest user stories and design the SQL DB.
+
+  **Next week:**  Work together for backend code and SQL DB.
+
 ## Past week team activities:
 
 Description of activities in the past week and who was involved
