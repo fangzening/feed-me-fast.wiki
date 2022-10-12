@@ -49,11 +49,6 @@ The team will design the basic user interface and pages, build related database,
 
   **Next week:**  Continue Writing frontend react.js code, finishing the sign in page of frontend.
 
-* **Divyesh**: Manually testing the application.
-
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
-
 * **Yinda Yang**: Complete c4 graph, design user interface, communicate for design.
 
   **Next week:**  Work together for front end.
@@ -67,7 +62,7 @@ The team will design the basic user interface and pages, build related database,
 Description of activities in the past week and who was involved
 
 * Working group meeting (ALL) 10/04/2022
-* page design (Bob & Carlos) 10/05/2022
+* page design (ALL) 10/05/2022
 
 ## Team Project Decisions:
 * No changes since last week
