@@ -16,8 +16,10 @@
 |:--|:--|:-- |
 | come up with the complete user story | ✅ | 100%  |
 | reconstruct the C4 diagram for architecture | ✅ | 100% |
-| Sign Up / Sign In |  🔶 | 20% |
 | design the user interface prototype |  🔶 | 50% |
+| Sign Up / Sign In |  🔶 | 20% |
+| product overview page |  🔶 | 20% |
+| design database schema and build tables |  🔶 | 20% |
 
 
 
