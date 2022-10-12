@@ -18,8 +18,8 @@
 | reconstruct the C4 diagram for architecture | ✅ | 100% |
 | design the user interface prototype |  🔶 | 50% |
 | Sign Up / Sign In |  🔶 | 20% |
-| product overview page |  🔶 | 20% |
-| design database schema and build tables |  🔶 | 20% |
+| product overview page |  🔶 | 5% |
+| design database schema and build tables |  🔶 | 10% |
 
 
 
