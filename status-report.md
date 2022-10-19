@@ -67,4 +67,4 @@ Description of activities in the past week and who was involved
 
 ## Other Comments:
 ![Front-end-design.jpg](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/Front-end-design.jpg)
-[prototype.mp4](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/prototype.mp4)
+![prototype.mp4](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/prototype.mp4)
