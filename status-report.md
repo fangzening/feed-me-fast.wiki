@@ -47,7 +47,7 @@ The team will design the basic user interface and pages, build related database,
 
   **Next week:**  Continue Writing frontend react.js code, finishing the sign in page of frontend.
 
-* **Yinda Yang**: Complete c4 graph, design user interface, communicate for design.
+* **Yinda Yang**: Front end design, write react.js code.
 
   **Next week:**  Work together for front end.
 
