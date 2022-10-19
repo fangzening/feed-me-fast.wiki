@@ -1,6 +1,6 @@
 # Project Feed me fast Status Update
 ## start of Sprint 1
-## Date:  2022-10-01 - 2022-10-11
+## Date:  2022-10-01 - 2022-10-18
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,18 +14,16 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| come up with the complete user story | ✅ | 100%  |
-| reconstruct the C4 diagram for architecture | ✅ | 100% |
-| design the user interface prototype |  🔶 | 50% |
-| Sign Up / Sign In |  🔶 | 20% |
-| product overview page |  🔶 | 5% |
-| design database schema and build tables |  🔶 | 10% |
+| user sign up/log in page |  🔶 | 20% |
+| product overview page (Manu) |  🔶 | 5% |
+| order page (delivery/pick up) |  🔶 | 5% |
+| customer payment functions |  🔶 | 0% |
+| business owner and rider page for notification |  🔶 | 0% |
 
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
-We are at the start of the project, the team settled with the overall architecture, and are discussing the functions of prototype and try to design some interface page for front end. 
-
+We are at the end of the sprint 1, the team settled with the overall architecture, and start designing the main pages for the product in the front end, meanwhile, we are building the back end api to meet the function requirements.
 
 ## Team Status Summary:
 The team will design the basic user interface and pages, build related database, at the same time, learn react.js and back-end architecture. 
