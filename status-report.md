@@ -43,7 +43,7 @@ The team will design the basic user interface and pages, build related database,
 
   **Next week:** Continue writing backend code.
 
-* **Yulong Yan**: Coming up with complete user story and adding to issues. Learning the react.js framework.
+* **Yulong Yan**: Front end design, write react.js code.
 
   **Next week:**  Continue Writing frontend react.js code, finishing the sign in page of frontend.
 
