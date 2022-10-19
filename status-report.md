@@ -35,9 +35,9 @@ The team will design the basic user interface and pages, build related database,
 
 ## Individual Team Member Status:
 
-* **Zening Fang**: Working on architecture design, draw C4 graph for containers, design the user interface prototype.
+* **Zening Fang**: design and build SQL DB, set up code base.
     
-  **Next week:** design and build SQL DB, set up spring boot start page and log in function..
+  **Next week:** write sign up/ log in functions.
 
 * **Yixiang Zhang**: Learn the springboot framework and build a basic environment.
 
