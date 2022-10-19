@@ -66,4 +66,4 @@ Description of activities in the past week and who was involved
 * No changes since last week
 
 ## Other Comments:
-No other comments
+[Front-end-design.jpg](https://github.com/fangzening/feed-me-fast/blob/main/Artifacts/Front-end-design.jpg)
