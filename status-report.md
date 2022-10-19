@@ -59,7 +59,7 @@ The team will design the basic user interface and pages, build related database,
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 10/04/2022
+* Working group meeting (ALL) 10/18/2022
 * page design (ALL) 10/05/2022
 
 ## Team Project Decisions:
