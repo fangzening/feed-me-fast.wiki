@@ -14,8 +14,8 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| user sign up/log in page |  🔶 | 80% |
-| product overview page (Manu) |  🔶 | 50% |
+| user sign up/log in page |  🔶 | 50% |
+| product overview page (Manu) |  🔶 | 40% |
 | order page (delivery/pick up) |  🔶 | 30% |
 | customer payment functions |  🔶 | 0% |
 | business owner and rider page for notification |  🔶 | 0% |
