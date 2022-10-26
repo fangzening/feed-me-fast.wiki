@@ -1,6 +1,6 @@
 # Project Feed me fast Status Update
-## start of Sprint 1
-## Date:  2022-10-01 - 2022-10-18
+## middle of Sprint 2
+## Date:  2022-10-23 - 2022-11-02
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
