@@ -59,8 +59,8 @@ The team almost finish building basic user interface and pages for sign up/log i
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 10/18/2022
-* page design (ALL) 10/17/2022
+* Working group meeting (ALL) 10/25/2022
+* page design (ALL) 10/25/2022
 
 ## Team Project Decisions:
 * No changes since last week
