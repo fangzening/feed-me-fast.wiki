@@ -14,19 +14,19 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| user sign up/log in page |  🔶 | 50% |
-| product overview page (Manu) |  🔶 | 6% |
-| order page (delivery/pick up) |  🔶 | 5% |
+| user sign up/log in page |  🔶 | 80% |
+| product overview page (Manu) |  🔶 | 50% |
+| order page (delivery/pick up) |  🔶 | 30% |
 | customer payment functions |  🔶 | 0% |
 | business owner and rider page for notification |  🔶 | 0% |
 
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
-We are at the end of the sprint 1, the team settled with the overall architecture, and start designing the main pages for the product in the front end, meanwhile, we are building the back end api to meet the function requirements.
+We are at the middle of the sprint 2, the team is developing the front end pages based on our prototype design, meanwhile, we are building the back end api to connect with db and front end buttons.
 
 ## Team Status Summary:
-The team will design the basic user interface and pages, build related database, at the same time, learn react.js and back-end architecture. 
+The team almost finish building basic user interface and pages for sign up/log in, currently diving into the product menu page, build related database, at the same time, learn react.js and back-end architecture. 
 
 ## Team Goals for the upcoming week: 
 - settle down with work distribution.
@@ -35,9 +35,9 @@ The team will design the basic user interface and pages, build related database,
 
 ## Individual Team Member Status:
 
-* **Zening Fang**: design and build SQL DB, set up code base.
+* **Zening Fang**: update the database based on the new function list, write django rest api to connect the front end.
     
-  **Next week:** write sign up/ log in functions.
+  **Next week:** keep working on the back-end transaction.
 
 * **Yixiang Zhang**: Learn the springboot framework and build a basic environment.
 
