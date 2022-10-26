@@ -39,7 +39,7 @@ The team almost finish building basic user interface and pages for sign up/log i
     
   **Next week:** keep working on the back-end transaction.
 
-* **Yixiang Zhang**: Learn the springboot framework and build a basic environment.
+* **Yixiang Zhang**: Learn the django rest api and build a basic environment.
 
   **Next week:** Continue writing backend code.
 
