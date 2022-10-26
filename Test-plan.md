@@ -7,10 +7,16 @@ This project will be a convenient pick up & delivery app, which is designed to h
 Every team member will participate in the testing phase.
 
 
-## Usbility 
+## test procedure 
 
+### Unit testing
+Validating that each software unit performs as expected.
 
-### Working team meetings
-The team will communicate through WeChat regularly, and meet on Wednesday's class for gathering details. Other than that, we will use zoom to hold remote meetings at least once a week. 
+### Functional testing
+Checking functions by emulating business scenarios, based on functional requirements. we may use black-box testing to test different functions, like sign in, choose products, order delivery, etc.
 
-We have agreed that Sunday night will be our weekly group meeting time. 
+### Performance testing
+Testing how the software performs under different workloads or platforms.
+
+### Usability testing
+Validating how well a customer can use a system or web application to complete a task. We will find our friends and classmates to operate the app and ask for their feedback, also we may write an surveys for them to fill after trying the app. 
