@@ -14,7 +14,7 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| user sign up/log in page |  🔶 | 50% |
+| user sign up/log in page |  🔶 | 60% |
 | product overview page (Manu) |  🔶 | 40% |
 | order page (delivery/pick up) |  🔶 | 30% |
 | customer payment functions |  🔶 | 0% |
@@ -51,7 +51,7 @@ The team almost finish building basic user interface and pages for sign up/log i
 
   **Next week:**  Work together for front end.
 
-* **YiYang Shi**: Making the springboot and complete new functions, finish the rest user stories and design the SQL DB.
+* **YiYang Shi**: Complete new functions using changed plan, finish the rest user stories and design the SQL DB.
 
   **Next week:**  Work together for backend code and SQL DB.
 
@@ -59,8 +59,8 @@ The team almost finish building basic user interface and pages for sign up/log i
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 10/25/2022
-* page design (ALL) 10/25/2022
+* Working group meeting (ALL) 11/1/2022
+* page design (ALL) 11/1/2022
 
 ## Team Project Decisions:
 * No changes since last week
