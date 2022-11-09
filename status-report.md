@@ -1,6 +1,6 @@
 # Project Feed me fast Status Update
 ## middle of Sprint 2
-## Date:  2022-10-23 - 2022-11-02
+## Date:  2022-11-02 - 2022-11-09
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,9 +14,9 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| user sign up/log in page |  🔶 | 60% |
-| product overview page (Manu) |  🔶 | 40% |
-| order page (delivery/pick up) |  🔶 | 30% |
+| user sign up/log in page |  🔶 | 80% |
+| product overview page (Manu) |  🔶 | 50% |
+| order page (delivery/pick up) |  🔶 | 50% |
 | customer payment functions |  ⛔️ | 0% |
 | business owner and rider page for notification |  ⛔️ | 0% |
 
@@ -59,8 +59,8 @@ The team almost finish building basic user interface and pages for sign up/log i
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 11/1/2022
-* page design (ALL) 11/1/2022
+* Working group meeting (ALL) 11/8/2022
+* page design (ALL) 11/8/2022
 
 ## Team Project Decisions:
 * No changes since last week
