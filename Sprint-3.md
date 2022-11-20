@@ -39,7 +39,7 @@ The team almost finish building basic user interface and pages for sign up/log i
     
   **Next week:** keep working on the back-end transaction.
 
-* **Yixiang Zhang**: Joint debugging with the front end.
+* **Yixiang Zhang**: Joint debugging with the front end and add API documentation.
 
   **Next week:** Continue writing backend code.
 
