@@ -16,8 +16,8 @@
 |:--|:--|:-- |
 | user sign up/log in page |✅ | 100% |
 | product overview page (Manu) |✅ | 100% |
-| order page (delivery/pick up) |  🔶 | 70% |
-| customer payment functions |    🔶 | 25% |
+| order page (delivery/pick up) |✅ | 100% |
+| customer payment functions |    🔶 | 85% |
 | business owner and rider page for notification |  ⛔️ | 0% |
 
 
