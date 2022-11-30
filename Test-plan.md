@@ -21,13 +21,6 @@ Features predicted to be most often used by end-users, login, select food, check
 Validating that each software unit performs as expected.
 
 
-
-### Functional testing
-Checking functions by emulating business scenarios, based on functional requirements. we may use black-box testing to test different functions, like sign in, choose products, order delivery, etc.
-
-### Performance testing
-Testing how the software performs under different workloads or platforms.
-
 ### Usability testing
 Validating how well a customer can use a system or web application to complete a task. We will find our friends and classmates or other volunteers from society to operate the app and ask for their feedback, also we may write an surveys for them to fill after trying the app. 
 
