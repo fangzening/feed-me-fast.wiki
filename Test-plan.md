@@ -9,8 +9,18 @@ Every team member will participate in the testing phase.
 
 ## test procedure 
 
+### scope
+The test scope of this project will focus on ensuring proper functionality of source code for the front-end and back-end. Not included in the scope of this test plan are features that are identified as low-priority, as well as features that are identified as low-risk.
+
+Tests will be prioritized based on the following criteria:
+High priority user story
+High-risk areas like search function, add to cart funtion
+Features predicted to be most often used by end-users, login, select food, check cart.
+
 ### Unit testing
 Validating that each software unit performs as expected.
+
+
 
 ### Functional testing
 Checking functions by emulating business scenarios, based on functional requirements. we may use black-box testing to test different functions, like sign in, choose products, order delivery, etc.
