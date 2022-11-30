@@ -1,4 +1,5 @@
 Url: /swagger
+Visit for more details.
 
 Screenshot:
 
