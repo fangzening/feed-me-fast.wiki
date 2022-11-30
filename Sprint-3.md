@@ -1,6 +1,6 @@
 # Project Feed me fast Status Update
-## Beginning of Sprint 3
-## Date:  2022-11-09 - 2022-11-16
+## Sprint 3
+## Date:  2022-11-23 - 2022-11-29
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -16,14 +16,14 @@
 |:--|:--|:-- |
 | user sign up/log in page |✅ | 100% |
 | product overview page (Manu) |✅ | 100% |
-| order page (delivery/pick up) |  🔶 | 60% |
-| customer payment functions |    🔶 | 10% |
+| order page (delivery/pick up) |  🔶 | 70% |
+| customer payment functions |    🔶 | 25% |
 | business owner and rider page for notification |  ⛔️ | 0% |
 
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
-We are at the beginning of the sprint 3, the team is solving the questions that we met last week. Meanwhile, we are continue building the back end api to connect with db and front end buttons and try to make the connection successful.
+In this part of sprint 3, the team is solving the questions that we met last week. Meanwhile, we are continue building the back end api to connect with db and front end buttons and try to make the connection successful.
 
 ## Team Status Summary:
 The team almost finish building basic user interface and pages for sign up/log in, currently diving into the product menu page, build related database, at the same time, then work together to solve the rest problems. 
@@ -59,8 +59,8 @@ The team almost finish building basic user interface and pages for sign up/log i
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 11/15/2022
-* page design (ALL) 11/15/2022
+* Working group meeting (ALL) 11/29/2022
+* page design (ALL) 11/29/2022
 
 ## Team Project Decisions:
 * No changes since last week
