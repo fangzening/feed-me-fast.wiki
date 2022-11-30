@@ -19,6 +19,7 @@ Features predicted to be most often used by end-users, login, select food, check
 
 ### Unit testing
 Validating that each software unit performs as expected. By adding the tests_view.py: 
+
 setUpTestData(cls) method is marked @classmethod since its executed first when the class is executed. Within this function, we create food objects stored in a temporary test database and used throughout the test class.
 
 test_url_exists method makes a HTTP request to the provided path and checks if the result code is successful.
