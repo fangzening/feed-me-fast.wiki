@@ -18,7 +18,12 @@ High-risk areas like search function, add to cart funtion
 Features predicted to be most often used by end-users, login, select food, check cart.
 
 ### Unit testing
-Validating that each software unit performs as expected.
+Validating that each software unit performs as expected. By adding the tests_view.py: 
+setUpTestData(cls) method is marked @classmethod since its executed first when the class is executed. Within this function, we create student objects stored in a temporary test database and used throughout the test class.
+test_url_exists method makes a HTTP request to the provided path and checks if the result code is successful.
+test_url_accessible_by_name methods construct a URL from the given name and make a HTTP request to the created URL, then checks the status code of the request.
+test_view_uses_correct_template method checks if the correct template is loaded when the specified path is visited.
+test_pagination_is_correct method tests if the data returned is paginated.
 
 
 ### Usability testing
