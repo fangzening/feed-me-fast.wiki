@@ -20,6 +20,7 @@ Testing how the software performs under different workloads or platforms.
 
 ### Usability testing
 Validating how well a customer can use a system or web application to complete a task. We will find our friends and classmates or other volunteers from society to operate the app and ask for their feedback, also we may write an surveys for them to fill after trying the app. 
+
 ![13](https://user-images.githubusercontent.com/99690306/204928801-e47d7e66-4352-4a76-9b93-222dc4155f04.png)
 ![14](https://user-images.githubusercontent.com/99690306/204928817-53bcf2a5-a9a2-47ab-99c7-0b4a6d4863bd.png)
 ![15](https://user-images.githubusercontent.com/99690306/204928839-42c4efef-a476-43ee-b140-6d2a0f44bd92.png)
